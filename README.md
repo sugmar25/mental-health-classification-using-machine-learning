@@ -2,12 +2,13 @@
 Classifying social-media statements into seven mental health categories using Support Vector Machines and optimised XGBoost, with a full machine-learning life cycle: data cleaning, TF-IDF encoding, exploratory data analysis, model building, 3-D visualisation, and hyperparameter tuning and evaluation.
 
 ## Structure
+```
 mental-health-classification-using-machine-learning/
-
 ├── data/Combined_Data.csv              # Dataset (53,043 rows, 7 classes)
 ├── output_plots/                       # Generated figures (auto-created)
 ├── src/mental_health_analysis.py       # Main script
 └── README.md
+```
 
 ## Setup & run
 ```bash
